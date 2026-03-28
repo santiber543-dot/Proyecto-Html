@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNexus | Premium Hardware Store</title>
+    <link rel="icon" type="image/png" href="./static/img/tin.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        :root { --neon-blue: #00d4ff; --dark-bg: #0b0e14; }
+        body { background-color: var(--dark-bg); color: white; font-family: 'Roboto', sans-serif; scroll-behavior: smooth; }
+        h1, h2, .navbar-brand { font-family: 'Orbitron', sans-serif; color: var(--neon-blue); text-transform: uppercase; }
+        
+        /* Navbar Transparente */
+        .navbar { background: rgba(11, 14, 20, 0.9) !important; backdrop-filter: blur(10px); border-bottom: 1px solid var(--neon-blue); }
+        
+        /* Glassmorphism Cards (Punto h) */
+        .card { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); transition: 0.4s; color: white; }
+        .card:hover { transform: translateY(-10px); border-color: var(--neon-blue); box-shadow: 0 0 20px rgba(0, 212, 255, 0.2); }
+        
+        /* Video Responsivo (Punto e) */
+        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; border-radius: 15px; overflow: hidden; border: 2px solid var(--neon-blue); }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        /* Botones Neón */
+        .btn-info { background: var(--neon-blue); border: none; font-weight: bold; transition: 0.3s; }
+        .btn-info:hover { box-shadow: 0 0 20px var(--neon-blue); transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top animate__animated animate__fadeInDown">
+        <div class="container">
+            <a class="navbar-brand" href=""><i class="fas fa-microchip me-2"></i>TechNexus</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#productos">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comparativa">Especificaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/inicio de secion.html">Inicio de sesion</a></li>
+                    
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?w=1600&auto=format&fit=crop" class="d-block w-100" style="height: 60vh; object-fit: cover; filter: brightness(0.5);" alt="Tech 1">
+                <div class="carousel-caption">
+                    <h1 class="animate__animated animate__zoomIn">Hardware de Élite</h1>
+                    <p>Llevamos tu rendimiento al siguiente nivel.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=1600&auto=format&fit=crop" class="d-block w-100" style="height: 60vh; object-fit: cover; filter: brightness(0.5);" alt="Tech 2">
+                <div class="carousel-caption">
+                    <h1>Mundo Gaming</h1>
+                    <p>Equípate con lo mejor de la RTX 50 Series.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="container my-5 py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 animate__animated animate__fadeInLeft">
+                <h2>¿Por qué elegirnos?</h2>
+                <ul class="list-group list-group-flush mt-3">
+                    <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-check-circle text-info me-2"></i> Garantía Global de 24 meses</li>
+                    <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-shipping-fast text-info me-2"></i> Envío Express en 24 horas</li>
+                    <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-tools text-info me-2"></i> Centro de Soporte Técnico Especializado</li>
+                </ul>
+            </div>
+            <div class="col-lg-6 animate__animated animate__fadeInRight">
+                <div class="video-wrapper shadow-lg">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/OvpFcOSh9MA?si=rUEJj6FBlrHLsou9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="container my-5">
+    <div class="row mb-5 align-items-center">
+        <div class="col-md-4">
+            <h2 class="mb-0">Nexus Store</h2>
+        </div>
+        <div class="col-md-8">
+            <div class="d-flex flex-wrap justify-content-md-end gap-2 mt-3 mt-md-0">
+                <div class="input-group style-search mb-2" style="max-width: 300px;">
+                    <span class="input-group-text bg-dark border-secondary text-info"><i class="fas fa-search"></i></span>
+                    <input type="text" id="searchInput" class="form-control bg-dark text-white border-secondary" placeholder="Buscar hardware...">
+                </div>
+                <div class="btn-group">
+                    <button class="btn btn-outline-info active filter-btn" data-filter="all">Todos</button>
+                    <button class="btn btn-outline-info filter-btn" data-filter="lap">Laptops</button>
+                    <button class="btn btn-outline-info filter-btn" data-filter="gpu">Componentes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4" id="productGrid">
+        
+        <div class="col-md-4 product-item lap">
+            <div class="card h-100 shadow-lg border-0">
+                <div class="position-absolute top-0 start-0 m-3">
+                    <span class="badge bg-danger animate__animated animate__pulse animate__infinite">OFERTA -20%</span>
+                </div>
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500" class="card-img-top p-2 rounded-4" alt="Laptop">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-2">
+                        <small class="text-info font-monospace">LAPTOP-PRO</small>
+                        <div class="text-warning small">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <h5 class="card-title fw-bold">MacBook Pro M3 Max</h5>
+                    <p class="card-text text-secondary small">Chip M3 con 16 núcleos de CPU. El futuro hoy.</p>
+                    
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span>Stock disponible</span>
+                            <span class="text-info">5 unidades</span>
+                        </div>
+                        <div class="progress" style="height: 5px; background: #222;">
+                            <div class="progress-bar bg-info" style="width: 25%"></div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <span class="text-secondary text-decoration-line-through small">$1,899</span>
+                            <br>
+                            <span class="fs-4 fw-bold text-white">$1.400.00</span>
+                        </div>
+                        <button class="btn btn-info shadow-sm" onclick="alert('Añadido al carrito')">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 product-item gpu">
+            <div class="card h-100 shadow-lg border-0">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTglw2DvEppfA8z56pbI9_9HmuYB5fMFyWjmA&s" class="card-img-top p-2 rounded-4" alt="GPU">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-2">
+                        <small class="text-info font-monospace">NVIDIA-RTX</small>
+                        <div class="text-warning small">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <h5 class="card-title fw-bold">RTX 5090 Ti</h5>
+                    <p class="card-text text-secondary small">24GB GDDR7. La reina del 4K y Ray Tracing.</p>
+                        <div class="mb-3">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span>Stock disponible</span>
+                            <span class="text-info">5 unidades</span>
+                        </div>
+                        <div class="progress" style="height: 5px; background: #222;">
+                            <div class="progress-bar bg-info" style="width: 25%"></div>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="mb-3 text-success small">
+                        <i class="fas fa-bolt me-1"></i> Envío gratis hoy
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <span class="fs-4 fw-bold text-white">$2.100.000</span>
+                        <button class="btn btn-info shadow-sm">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 product-item periferico">
+            <div class="card h-100 shadow-lg border-0">
+                <div class="position-absolute top-0 start-0 m-3">
+                    <span class="badge bg-info text-dark fw-bold">NUEVO</span>
+                </div>
+                <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500" class="card-img-top p-2 rounded-4" alt="Monitor">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-2">
+                        <small class="text-info font-monospace">MONITOR-ULTRA</small>
+                        <div class="text-warning small">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <h5 class="card-title fw-bold">Monitor OLED 240Hz</h5>
+                    <p class="card-text text-secondary small">Colores perfectos y respuesta de 0.03ms.</p>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span>Stock disponible</span>
+                            <span class="text-info">5 unidades</span>
+                        </div>
+                        <div class="progress" style="height: 5px; background: #222;">
+                            <div class="progress-bar bg-info" style="width: 25%"></div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-5">
+                        <span class="fs-4 fw-bold text-white">$850.000</span>
+                        <button class="btn btn-info shadow-sm">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <section id="comparativa" class="container my-5 py-5">
+    <div class="text-center mb-5 animate__animated animate__fadeIn">
+        <h2 class="display-6 fw-bold">Análisis de Rendimiento</h2>
+        <p class="text-info font-monospace">Pruebas reales de estrés en resolución 4K Ultra</p>
+    </div>
+
+    <div class="table-responsive shadow-2-strong rounded-4 border border-secondary" style="backdrop-filter: blur(10px); background: rgba(15, 20, 28, 0.7);">
+        <table class="table table-dark table-hover align-middle mb-0">
+            <thead class="bg-info">
+                <tr class="text-info border-bottom border-info" style="--bs-text-opacity: .8;">
+                    <th class="py-4 ps-4">EQUIPO / CATEGORÍA</th>
+                    <th class="py-4"><i class="fas fa-microchip me-2"></i>CPU POWER</th>
+                    <th class="py-4"><i class="fas fa-gamepad me-2"></i>FPS (AVG)</th>
+                    <th class="py-4"><i class="fas fa-thermometer-half me-2"></i>TEMP</th>
+                    <th class="py-4 pe-4">RANKING</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="ps-4">
+                        <div class="d-flex align-items-center">
+                            <div class="flex-shrink-0 btn btn-sm btn-outline-info me-3"><i class="fas fa-crown"></i></div>
+                            <div>
+                                <h6 class="mb-0">Nexus Genesis X</h6>
+                                <small class="text-secondary">RTX 5090 + i9-14900K</small>
+                            </div>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="progress bg-dark" style="height: 8px; width: 120px;">
+                            <div class="progress-bar bg-info animate__animated animate__slideInLeft" style="width: 98%"></div>
+                        </div>
+                    </td>
+                    <td><span class="badge rounded-pill bg-dark border border-info px-3">240 FPS</span></td>
+                    <td><span class="text-success small"><i class="fas fa-arrow-down me-1"></i>55°C</span></td>
+                    <td class="pe-4 text-center">
+                        <div class="text-warning small">
+                            <i class="fas fa-star"></i> S++
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="ps-4">
+                        <div class="d-flex align-items-center">
+                            <div class="flex-shrink-0 btn btn-sm btn-outline-secondary me-3"><i class="fas fa-bolt"></i></div>
+                            <div>
+                                <h6 class="mb-0">Nexus Phantom V2</h6>
+                                <small class="text-secondary">RTX 4070 + Ryzen 7</small>
+                            </div>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="progress bg-dark" style="height: 8px; width: 120px;">
+                            <div class="progress-bar bg-info animate__animated animate__slideInLeft" style="width: 75%"></div>
+                        </div>
+                    </td>
+                    <td><span class="badge rounded-pill bg-dark border border-secondary px-3">144 FPS</span></td>
+                    <td><span class="text-warning small"><i class="fas fa-minus me-1"></i>68°C</span></td>
+                    <td class="pe-4 text-center">
+                        <div class="text-info small">
+                            <i class="fas fa-star"></i> A+
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="ps-4">
+                        <div class="d-flex align-items-center">
+                            <div class="flex-shrink-0 btn btn-sm btn-outline-secondary me-3"><i class="fas fa-laptop"></i></div>
+                            <div>
+                                <h6 class="mb-0">Nexus Stealth S</h6>
+                                <small class="text-secondary">RTX 4050 + i5-13gen</small>
+                            </div>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="progress bg-dark" style="height: 8px; width: 120px;">
+                            <div class="progress-bar bg-secondary animate__animated animate__slideInLeft" style="width: 45%"></div>
+                        </div>
+                    </td>
+                    <td><span class="badge rounded-pill bg-dark border border-secondary px-3">60 FPS</span></td>
+                    <td><span class="text-danger small"><i class="fas fa-arrow-up me-1"></i>78°C</span></td>
+                    <td class="pe-4 text-center">
+                        <div class="text-secondary small">
+                            <i class="fas fa-star"></i> B
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+    <section id="contacto" class="container my-5 py-5">
+    <div class="text-center mb-5 animate__animated animate__fadeIn">
+        <h2 class="display-5 fw-bold">Centro de Comando</h2>
+        <p class="text-info font-monospace">¿Tienes dudas técnicas? Nuestro equipo de expertos responde en menos de 2 horas.</p>
+    </div>
+
+    <div class="row g-5">
+        <div class="col-lg-5 animate__animated animate__fadeInLeft">
+            <div class="card h-100 p-4 border-0 shadow-lg" style="background: rgba(255,255,255,0.03); backdrop-filter: blur(15px);">
+                <h3 class="h4 mb-4 text-info"><i class="fas fa-map-marker-alt me-2"></i>Nuestra Sede</h3>
+                
+                <div class="ratio ratio-16x9 rounded-3 mb-4 border border-secondary overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.7241280875953!2d-74.072092!3d4.653332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMzknMTIuMCJOIDc0wrAwNCcxOS41Ilc!5e0!3m2!1ses!2s!4v1711620000000!5m2!1ses!2s" 
+                    style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                    <div class="btn btn-outline-info btn-sm rounded-circle me-3"><i class="fas fa-phone"></i></div>
+                    <div><p class="mb-0 small text-secondary">Línea Directa</p><strong>+57 300 123 4567</strong></div>
+                </div>
+                <div class="d-flex align-items-center">
+                    <div class="btn btn-outline-info btn-sm rounded-circle me-3"><i class="fas fa-envelope"></i></div>
+                    <div><p class="mb-0 small text-secondary">Email Soporte</p><strong>soporte@technexus.com</strong></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-7 animate__animated animate__fadeInRight">
+            <div class="p-5 rounded-4 shadow-lg h-100" style="background: linear-gradient(145deg, #161b22, #0b0e14); border: 1px solid #30363d;">
+                <form class="row g-4 needs-validation" novalidate>
+                    <div class="col-md-6">
+                        <label class="form-label text-info small fw-bold">CLIENTE_NOMBRE</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-transparent border-secondary text-secondary"><i class="fas fa-user"></i></span>
+                            <input type="text" class="form-control bg-transparent text-white border-secondary" placeholder="Escribe tu nombre" required>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label text-info small fw-bold">CLIENTE_EMAIL</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-transparent border-secondary text-secondary"><i class="fas fa-at"></i></span>
+                            <input type="email" class="form-control bg-transparent text-white border-secondary" placeholder="correo@ejemplo.com" required>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label text-info small fw-bold">TIPO_DE_CONSULTA</label>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <input type="radio" class="btn-check" name="options" id="opt1" checked>
+                            <label class="btn btn-outline-secondary btn-sm" for="opt1">Ventas</label>
+                            
+                            <input type="radio" class="btn-check" name="options" id="opt2">
+                            <label class="btn btn-outline-secondary btn-sm" for="opt2">Soporte Técnico</label>
+                            
+                            <input type="radio" class="btn-check" name="options" id="opt3">
+                            <label class="btn btn-outline-secondary btn-sm" for="opt3">Garantía</label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label text-info small fw-bold">MENSAJE_ENCRIPTADO</label>
+                        <textarea class="form-control bg-transparent text-white border-secondary" rows="4" placeholder="Describe tu requerimiento aquí..."></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-info w-100 py-3 fw-bold text-uppercase">
+                            <i class="fas fa-paper-plane me-2"></i> Ejecutar Envío
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="text-center py-4 border-top border-secondary mt-5">
+        <p class="text-secondary mb-0">&copy; 2026 Santiago Bernal| <a href="#" class="text-info">SANTIBER543@GMAIL.COM</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Lógica de Filtrado (Punto h mejorado)
+        const buttons = document.querySelectorAll('.filter-btn');
+        const items = document.querySelectorAll('.product-item');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelector('.filter-btn.active').classList.remove('active');
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+
+                items.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.classList.remove('d-none');
+                        item.classList.add('animate__animated', 'animate__fadeIn');
+                    } else {
+                        item.classList.add('d-none');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
